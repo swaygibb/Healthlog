@@ -1,0 +1,10 @@
+{
+  "name": "Fit Log",
+  "short_name": "Fit Log",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#b23d27",
+  "theme_color": "#b23d27",
+  "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }]
+}
